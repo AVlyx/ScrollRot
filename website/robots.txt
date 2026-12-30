@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://scrollrot.net/sitemap.xml
+Sitemap: https://avlyx.github.io/ScrollRot/sitemap.xml
